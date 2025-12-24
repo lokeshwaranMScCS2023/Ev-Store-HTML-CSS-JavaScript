@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EV E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="logo">Virat EV Store</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#product">Product</a></li>
+            <li><a href="#review">Review</a></li>
+            <li><a href="#prebook">Prebook</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <h1>Welcome to EV Store</h1>
+        <p>Discover the future of electric vehicles.</p>
+        <button onclick="scrollToSection('product')">Shop Now</button>
+    </section>
+
+    <!-- Product Section -->
+    <section id="product" class="product">
+        <h2>Our Products</h2>
+        <div class="product-container">
+            <div class="product-card">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.KocvZPJre8Z5Pif0AM2RYQHaE6?rs=1&pid=ImgDetMain&o=7&rm=3" alt="EV Model 1">
+                <h3>EV Model 1</h3>
+                <p>Price: ₹1,00,000</p>
+                <button onclick="prebookAlert('EV Model 1')">Prebook</button>
+            </div>
+            <div class="product-card">
+                <img src="https://images.carandbike.com/cms/Ather_450_X_Web_17_2ee7b9ca8a.jpg" alt="EV Model 2">
+                <h3>EV Model 2</h3>
+                <p>Price: ₹1,50,000</p>
+                <button onclick="prebookAlert('EV Model 2')">Prebook</button>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Review Section -->
+    <section id="review" class="review">
+        <h2>Customer Reviews</h2>
+        <div class="review-container">
+            <div class="review-card">
+                <p>"Amazing EV experience!"</p>
+            <img src="https://blog.playo.co/wp-content/uploads/2017/03/rohit-sharma-with-ipl-trophy.jpg"  style="width: 130px;height:250px" alt="EV Model 2">
+                <h4>- Rohit</h4>
+            </div>
+            <div class="review-card">
+                <p>"Smooth and efficient ride."</p>
+                  <img src="https://tse3.mm.bing.net/th/id/OIP.3P8iMoQsaIOJH34-xqGGIgHaRe?rs=1&pid=ImgDetMain&o=7&rm=3"  style="width: 130px;height:250px" alt="EV Model 2">
+                <h4>- Virat</h4>
+            </div>
+             <div class="review-card">
+                <p>"Good Battery backup."</p>
+                  <img src="https://www.livemint.com/lm-img/img/2025/05/27/1600x900/Tim_David_1748353723602_1748353723947.jpg"  style="width: 130px;height:250px" alt="EV Model 2">
+                <h4>- TimDavid</h4>
+            </div> <div class="review-card">
+                <p>"Awesome Bike."</p>
+                  <img src="https://images.mid-day.com/images/images/2019/may/13/iplwin-i_l.JPG"  style="width: 130px;height:250px" alt="EV Model 2">
+                <h4>- hardik</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prebook Section -->
+    <section id="prebook" class="prebook">
+        <h2>Prebook Your EV</h2>
+        <form id="prebookForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <input type="text" id="model" placeholder="EV Model" required>
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p>Email: info@evstore.com</p>
+        <p>Phone: +91 1234567890</p>
+        <p>Address: 123 EV Street, India</p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2025 EV Store. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
